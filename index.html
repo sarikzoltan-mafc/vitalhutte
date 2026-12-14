@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VitalHütte – BEMER kipróbálás, bérlés, vásárlás</title>
+<meta name="claude:search" content="Bemutató weboldal a VitalHütte számára: BEMER fizikai érterápiás eszközök kipróbálása, bérlése és vásárlása gyógyszerész kíséretében. Narancssárga, házikós arculatú, egyoldalas honlap részletes termékbemutatóval, fotógalériával, árlistával, bérlési csomagokkal és feltételekkel, biztonsági információkkal, GYIK-kel és ajánlatkérő űrlappal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1a18);--soft:light-dark(#fff4e4,#2a241d);--ink:light-dark(#3a3a3c,#f1ece6);--mute:light-dark(#66666a,#b9b1a8);--or:#fe9602;--ord:light-dark(#c96f00,#ffb547);--red:#e3201e;--line:light-dark(#ecdcc6,#3b332a);--card:light-dark(#ffffff,#24201c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0 0 .5em;color:var(--ink)}h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:19px}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--ord)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:72px 0}.lead{font-size:18px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700}
+.btn.p{background:var(--red);color:#fff}.btn.s{border-color:currentColor;color:inherit;background:transparent}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:18px;height:64px}
+header img{height:46px;width:auto}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}nav a{flex:none;padding:8px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px}nav a:hover{background:var(--soft)}
+header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
+@media(max-width:760px){nav{display:none}header .w{justify-content:space-between}}
+</style>
+<header><div class="w">
+<a href="#top" aria-label="VitalHütte – vissza az elejére"><img src="logo.png" alt="VitalHütte logó"></a>
+<nav aria-label="Fő navigáció"><a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#termekek">Termékek</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a></nav>
+<a class="btn p" href="#ajanlat">Ajánlatkérés</a>
+</div></header>
+
+<style>
+#top{background:var(--or);color:#2b2118;padding:56px 0 64px;position:relative;overflow:hidden}
+#top .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+#top h1{font-size:clamp(34px,5.2vw,54px);font-weight:800;color:#24190f;line-height:1.05}
+#top .lead{color:#3a2a17;font-size:19px}
+#top .btn.s{color:#24190f}
+.hero-pic{position:relative;aspect-ratio:1;max-width:500px;width:100%;justify-self:center}
+.hero-pic .house{position:absolute;inset:0;background:#fff;clip-path:polygon(50% 0,100% 34%,100% 100%,0 100%,0 34%);border-radius:28px}
+.hero-pic .house{overflow:hidden}.hero-pic .house img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-pic .badge2{position:absolute;right:-4%;bottom:-6%;width:38%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(80,40,0,.25)}.hero-pic .badge2 img{width:78%;height:auto}
+.hero-pic svg{position:absolute;left:0;bottom:-6%;width:100%}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-weight:600;color:#3a2a17;font-size:15px}
+.facts span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+@media(max-width:820px){#top .w{grid-template-columns:minmax(0,1fr)}.hero-pic{max-width:320px;order:-1}}
+</style>
+<section id="top"><div class="w">
+<div>
+<h1>Mikrokeringés-támogatás otthonra – gyógyszerész kíséretében</h1>
+<p class="lead">Ismerje meg a BEMER fizikai érterápiás rendszert személyes bemutatón. Kipróbálhatja, kibérelheti vagy megvásárolhatja, és mindegyik esetben segítek a beállításban és a rendszeres használat kialakításában.</p>
+<div class="cta"><a class="btn p" href="#ajanlat">Bemutatót kérek</a><a class="btn s" href="#termekek">Termékek megtekintése</a></div>
+<div class="facts"><span>dr. Mihalik Orsolya, gyógyszerész</span><span>önálló BEMER-partner</span><span><a href="tel:+36709494355" style="color:inherit">+36 70 949 4355</a></span></div>
+</div>
+<div class="hero-pic" aria-hidden="true">
+<div class="house"><img src="foto/hero.jpg" alt="B.Box Evo vezérlő és B.Light Evo fénymodul az ágyon"></div>
+<div class="badge2"><img src="logo.png" alt=""></div>
+</div>
+</div></section>
+
+<style>
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.path{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.path .n{font-size:15px;font-weight:700;color:var(--ord)}
+.path h3{font-size:24px;margin:.2em 0 .4em}
+.path ul{padding-left:1.1em;margin:0 0 18px;color:var(--mute)}.path li{margin:.3em 0}
+.path .btn{margin-top:auto;align-self:flex-start}
+.path.hl{background:var(--soft);border-color:var(--or)}
+@media(max-width:860px){.paths{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="utak"><div class="w">
+<h2>Három út, egy cél: kipróbálni, mielőtt döntene</h2>
+<p class="lead">Nem kell rögtön vásárolnia. Válassza azt a formát, amely most a legjobban illik az életéhez.</p>
+<div class="paths">
+<div class="path"><div class="n">Ismerkedés</div><h3>Bemutató és kipróbálás</h3><ul><li>Személyes vagy telefonos előzetes beszélgetés</li><li>A készülék működésének bemutatása</li><li>Közösen átnézzük, kinek nem ajánlott a használat</li></ul><a class="btn s" href="#ajanlat" data-pick="kipróbálás">Időpontot kérek</a></div>
+<div class="path hl"><div class="n">Rugalmas</div><h3>Bérlés</h3><ul><li>Otthoni használat a saját napirendjében</li><li>Átadás, betanítás és beállítás</li><li>Havi díjas, kaució nélkül, beszámítással</li></ul><a class="btn p" href="#ajanlat" data-pick="bérlés: Evo szett">Bérlési ajánlatot kérek</a></div>
+<div class="path"><div class="n">Hosszú távon</div><h3>Vásárlás</h3><ul><li>Segítség a megfelelő szett kiválasztásában</li><li>Ember, ló és kutya számára is elérhető termékek</li><li>Átadás után is elérhető vagyok kérdésekkel</li></ul><a class="btn s" href="#ajanlat" data-pick="vásárlás">Vásárlási tanácsot kérek</a></div>
+</div>
+</div></section>
+
+<style>
+#bemer{background:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.mech{background:var(--card);border-radius:24px;padding:22px;border:1px solid var(--line)}
+.mech svg{width:100%;height:auto;display:block}
+.mech .cap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px;font-size:14px;color:var(--mute);text-align:center}
+.kv{display:grid;gap:14px;margin-top:18px}
+.kv div{border-left:4px solid var(--or);padding:2px 0 2px 14px}
+.kv b{display:block;color:var(--ink)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="bemer"><div class="w two">
+<div>
+<h2>Mi a BEMER?</h2>
+<p>A BEMER Therapy System Evo egy otthoni használatra tervezett rendszer. A B.Box Evo vezérlő gyenge, pulzáló elektromágneses jelet (PEMF) állít elő, és a hozzá csatlakoztatott applikátorok – például a teljes testet lefedő B.Body Evo – juttatják el a testhez. Egyes szettekben fényterápiás modul (B.Light) is van.</p>
+<p>A gyártó a módszert fizikai érterápiának nevezi: célja a legkisebb erek, vagyis a mikrokeringés működésének támogatása.</p>
+<div class="kv">
+<div><b>Orvostechnikai eszköz</b>Az Európai Unióban a B.Box Evo és a B.Body Evo IIa osztályú orvostechnikai eszköz a gyártó használati útmutatója szerint.</div>
+<div><b>Egyszerű használat</b>Fekve vagy ülve, előre beállított programokkal, akár alvás közben is.</div>
+<div><b>Kiegészítés, nem helyettesítés</b>A BEMER nem helyettesíti az orvosi vizsgálatot és kezelést. Betegség esetén mindig kérje kezelőorvosa véleményét.</div>
+</div>
+</div>
+<figure class="mech" style="margin:0">
+<svg viewBox="0 0 520 300" role="img" aria-label="Ábra: a vezérlő pulzáló jelet küld az applikátorba, amely a test mikroereit célozza">
+<rect x="20" y="105" width="110" height="90" rx="16" fill="#fe9602"/>
+<rect x="36" y="121" width="78" height="44" rx="6" fill="#fff"/>
+<path d="M44 145h10l5-12 6 22 6-16 5 6h28" fill="none" stroke="#e3201e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="220" text-anchor="middle" font-size="15" fill="currentColor" font-family="Noto Sans" font-weight="700">B.Box Evo</text>
+<path d="M140 150 C180 110 200 190 240 150 S300 110 330 150" fill="none" stroke="#fe9602" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+<text x="235" y="105" text-anchor="middle" font-size="14" fill="currentColor" font-family="Noto Sans">pulzáló jel</text>
+<g transform="translate(350 60)">
+<circle cx="80" cy="90" r="82" fill="#fff4e4" stroke="#fe9602" stroke-width="3"/>
+<path d="M14 90 C40 60 60 120 80 90 S120 60 146 90" fill="none" stroke="#e3201e" stroke-width="7" stroke-linecap="round"/>
+<path d="M40 40 C60 70 50 110 70 140" fill="none" stroke="#e3201e" stroke-width="3" opacity=".7"/>
+<path d="M100 30 C90 70 120 110 110 150" fill="none" stroke="#e3201e" stroke-width="3" opacity=".7"/>
+<path d="M30 120 C60 110 90 130 130 118" fill="none" stroke="#e3201e" stroke-width="2.5" opacity=".55"/>
+<circle cx="62" cy="86" r="5" fill="#e3201e"/><circle cx="96" cy="94" r="5" fill="#e3201e"/><circle cx="118" cy="84" r="4" fill="#e3201e"/>
+</g>
+<text x="430" y="275" text-anchor="middle" font-size="15" fill="currentColor" font-family="Noto Sans" font-weight="700">mikroerek</text>
+</svg>
+<div class="cap"><span>vezérlő és program</span><span>applikátor a testen</span><span>a cél: a mikrokeringés támogatása</span></div>
+</figure>
+</div></section>
+
+<style>
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:26px}
+.au{border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.au img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;object-position:50% 40%}
+.au>div{padding:16px 20px 20px}
+.au p{color:var(--mute);margin:0;font-size:15.5px}
+</style>
+<section id="kinek"><div class="w">
+<h2>Kinek szól?</h2>
+<p class="lead">A BEMER-termékcsalád embereknek, lovaknak és kutyáknak is kínál megoldást, kiegészítve wellness-termékekkel.</p>
+<div class="aud" id="aud"></div>
+</div></section>
+
+<style>
+.cats{display:flex;gap:8px;overflow-x:auto;margin:22px 0 8px;padding-bottom:4px}
+.cats button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--or);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.cats button[aria-selected=true]{background:var(--or);color:#24190f}
+.cintro{color:var(--mute);margin:10px 0 18px;max-width:75ch}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.pc>div{padding:18px 22px 22px}
+.pc .fig{margin:0;position:relative}.pc .pim{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;background:#efe9e6}
+.fig figcaption,.au figcaption{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;line-height:1.3;padding:3px 8px;border-radius:999px}
+.pc.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pc.wide .fig{height:100%}.pc.wide .pim{height:100%;aspect-ratio:auto;min-height:280px;object-fit:cover}
+.pc.wide{grid-column:1/-1}
+.pc .ico{width:88px;height:88px;border-radius:20px;background:var(--soft);display:grid;place-items:center}
+.pc .ico svg{width:64px;height:64px}
+.pc h3{font-size:21px;margin:0 0 4px}
+.pc .tl{color:var(--ord);font-weight:700;font-size:15px;margin-bottom:8px}
+.pc p{font-size:15.5px;margin-bottom:10px}
+.pc ul.ft{padding-left:1.1em;margin:0 0 12px;font-size:15px}.pc ul.ft li{margin:.25em 0}
+.pc details{background:var(--soft);border-radius:14px;padding:2px 14px;margin:0 0 12px}
+.pc summary{color:var(--ink);font-size:15px;padding:10px 0;min-height:44px;display:flex;align-items:center}
+.pc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:14.5px;margin:0 0 12px}
+.pc dt{color:var(--mute)}.pc dd{margin:0;font-weight:600}
+.pc .foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.pc .pz{font-size:24px;font-weight:800}
+.pc .btn{min-height:44px;padding:0 18px;font-size:15px}
+.cmp{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;overflow-x:auto}
+.cmp table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+.cmp th,.cmp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:center}
+.cmp th:first-child,.cmp td:first-child{text-align:left}
+.cmp thead th{font-size:16px}
+.cmp .y{color:#fff;background:var(--red);border-radius:50%;display:inline-grid;place-items:center;width:24px;height:24px;font-size:14px;font-weight:800}
+.cmp .n{color:var(--mute)}
+.cmp tfoot td{font-weight:800;font-size:17px;border:0}
+@media(max-width:900px){.plist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.pc.wide{display:flex}.pc.wide .pim{aspect-ratio:8/5;min-height:0}}
+</style>
+<section id="termekek"><div class="w">
+<h2>A termékek részletesen</h2>
+<p class="lead">Minden BEMER-rendszer ugyanarra a jelre épül. A különbség az, hogy hol és hogyan használja: fekve, ágyban, ülve, egy-egy testrészen, vagy épp a lova és a kutyája számára.</p>
+<div class="cats" role="tablist" id="cats"></div>
+<p class="cintro" id="cintro"></p>
+<div class="plist" id="plist"></div>
+<div class="cmp" id="cmp" hidden>
+<h3>Melyik szett mit tartalmaz?</h3>
+<table><thead><tr><th>Elem</th><th>Basic-Set Evo</th><th>Classic-Set Evo</th><th>Premium-Set Evo</th></tr></thead><tbody id="cmpb"></tbody><tfoot><tr><td>Listaár</td><td>3 590 €</td><td>4 490 €</td><td>4 790 €</td></tr></tfoot></table>
+<p class="note" style="margin-bottom:0">A szettek tartalma forgalmazónként és akciónként eltérhet. Vásárlás előtt a pontos tartalmat írásban is megerősítem.</p>
+</div>
+<p class="note">A műszaki adatok a BEMER hivatalos termékoldalairól és használati útmutatójából származnak. A fotók forrása: BEMER Magyarország, <a href="https://www.bemer3000.hu/galeria.html">bemer3000.hu</a>. Az árak a 26.1-es európai árlista bruttó euróárai.</p>
+</div></section>
+<style>
+#galeria{background:#24190f;color:#f7efe5}#galeria h2{color:#fff}#galeria .lead{color:#e6d6c2}
+.gs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 14px;scrollbar-width:thin}
+.gi{flex:0 0 min(300px,78%);margin:0;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:#3a2d21;min-width:0}
+.gi img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
+.gi figcaption{padding:10px 14px;font-size:14.5px;color:#f1e3d1}
+.gnav{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:6px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:2px solid #fe9602;background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.gnav small{color:#cdb89f}
+</style>
+<section id="galeria"><div class="w">
+<h2>Galéria</h2>
+<p class="lead">Így néz ki a BEMER a mindennapokban: otthon, úton, az istállóban és a kutya fekhelyén.</p>
+<div class="gs" id="gs" tabindex="0" aria-label="Fotógaléria"><figure class="gi"><img src="foto/g01.jpg" alt="Otthoni használat a B.Box Evóval" loading="lazy"><figcaption>Otthoni használat a B.Box Evóval</figcaption></figure><figure class="gi"><img src="foto/g02.jpg" alt="B.Pad Evo munka közben" loading="lazy"><figcaption>B.Pad Evo munka közben</figcaption></figure><figure class="gi"><img src="foto/g03.jpg" alt="Helyi kezelés a B.Spot Evóval" loading="lazy"><figcaption>Helyi kezelés a B.Spot Evóval</figcaption></figure><figure class="gi"><img src="foto/g04.jpg" alt="B.Light Evo fénymodul" loading="lazy"><figcaption>B.Light Evo fénymodul</figcaption></figure><figure class="gi"><img src="foto/g05.jpg" alt="Utazáshoz is magával viheti" loading="lazy"><figcaption>Utazáshoz is magával viheti</figcaption></figure><figure class="gi"><img src="foto/g06.jpg" alt="Lovas szett az istállóban" loading="lazy"><figcaption>Lovas szett az istállóban</figcaption></figure><figure class="gi"><img src="foto/g07.jpg" alt="Lábapplikátorok felhelyezése" loading="lazy"><figcaption>Lábapplikátorok felhelyezése</figcaption></figure><figure class="gi"><img src="foto/g08.jpg" alt="A lótakaró felhelyezése" loading="lazy"><figcaption>A lótakaró felhelyezése</figcaption></figure><figure class="gi"><img src="foto/g09.jpg" alt="Nyakapplikátor rögzítése" loading="lazy"><figcaption>Nyakapplikátor rögzítése</figcaption></figure><figure class="gi"><img src="foto/g10.jpg" alt="Kutya a BEMER-matracon" loading="lazy"><figcaption>Kutya a BEMER-matracon</figcaption></figure><figure class="gi"><img src="foto/g11.jpg" alt="B.Control Dog vezérlő" loading="lazy"><figcaption>B.Control Dog vezérlő</figcaption></figure><figure class="gi"><img src="foto/g12.jpg" alt="Dog Line, közelről" loading="lazy"><figcaption>Dog Line, közelről</figcaption></figure><figure class="gi"><img src="foto/g13.jpg" alt="A napi rutin része" loading="lazy"><figcaption>A napi rutin része</figcaption></figure><figure class="gi"><img src="foto/g14.jpg" alt="Fényterápia és vezérlő" loading="lazy"><figcaption>Fényterápia és vezérlő</figcaption></figure></div>
+<div class="gnav"><small>Fotók: BEMER Magyarország (Bemer Medicintechnika Kft.), <a href="https://www.bemer3000.hu/galeria.html" style="color:#ffb547">bemer3000.hu/galeria</a></small><span><button type="button" id="gp" aria-label="Előző képek">‹</button> <button type="button" id="gn" aria-label="Következő képek">›</button></span></div>
+</div></section>
+
+<style>
+#arak{background:var(--soft)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--or);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--or);color:#24190f}
+.prices{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pr{background:var(--card);border-radius:18px;padding:18px 20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.pr .nm{font-weight:700;font-size:17px}.pr .ds{color:var(--mute);font-size:14.5px}
+.pr .pz{font-size:28px;font-weight:800;color:var(--ord);margin-top:auto;padding-top:8px}
+.pr.top{border:2px solid var(--or)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+</style>
+<section id="arak"><div class="w">
+<h2>Termékek és listaárak</h2>
+<p class="lead">A BEMER hivatalos európai árlistája alapján (26.1-es kiadás). Az árak bruttó euróban értendők.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="prices" id="prices" role="tabpanel"></div>
+<p class="note">Forrás: BEMER Int. AG, „Pricelist” Rev. 26.1, Európában érvényes, áfát tartalmazó EUR-árak. A gyártó az árváltoztatás jogát fenntartja. A forintos árról, az aktuális ajánlatokról és a szettek pontos összetételéről személyesen tájékoztatom.</p>
+</div></section>
+
+<style>
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.pkc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.pkc.hl{border:2px solid var(--or);background:var(--soft)}
+.pkc .tag{font-size:14px;font-weight:700;color:var(--ord)}
+.pkc h3{font-size:22px;margin:.25em 0 .3em}
+.pkc .fee{font-size:32px;font-weight:800;color:var(--ink);line-height:1.1;margin:6px 0 2px}
+.pkc .fee small{font-size:16px;font-weight:600;color:var(--mute)}
+.pkc .sub{color:var(--mute);font-size:14.5px;margin-bottom:12px}
+.pkc ul{padding-left:1.1em;margin:0 0 16px;font-size:15.5px}.pkc li{margin:.3em 0}
+.pkc .btn{margin-top:auto;align-self:flex-start}
+.terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.tm{border-radius:18px;padding:18px;background:var(--soft)}
+.tm b{display:block;font-size:17px;margin-bottom:4px}
+.tm span{color:var(--mute);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:30px;counter-reset:s}
+.st{position:relative;padding:0 16px 0 0}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--or);color:#24190f;font-weight:800;font-size:19px;margin-bottom:12px;position:relative;z-index:1}
+.st::after{content:"";position:absolute;top:22px;left:46px;right:0;height:3px;background:var(--line)}
+.st:last-child::after{display:none}
+.st p{color:var(--mute);font-size:15px}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:26px}
+.vs div{border-radius:20px;padding:22px;border:1px solid var(--line)}
+.vs ul{margin:0;padding-left:1.1em}.vs li{margin:.35em 0}
+@media(max-width:960px){.pk,.vs{grid-template-columns:minmax(0,1fr)}.terms{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}.st::after{display:none}}
+@media(max-width:520px){.terms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="berles"><div class="w">
+<h2>Bérlés: próbálja ki otthon, kötelezettség nélkül</h2>
+<p class="lead">Havi díjas bérlés, átadással, betanítással és folyamatos támogatással. Ha később a vásárlás mellett dönt, a bérleti díj egy része beszámít a vételárba.</p>
+<div class="pk" id="pk"></div>
+<div class="terms" id="terms"></div>
+<h3 style="margin-top:44px;font-size:24px">A bérlés menete</h3>
+<div class="steps">
+<div class="st"><h3>Ingyenes konzultáció</h3><p>Telefonon átbeszéljük, mire használná, és átnézzük, nincs-e akadálya a használatnak.</p></div>
+<div class="st"><h3>Ajánlat és szerződés</h3><p>Megkapja a pontos díjat és feltételeket, majd rövid bérleti szerződést kötünk.</p></div>
+<div class="st"><h3>Átadás és betanítás</h3><p>Átadom a készüléket, és megmutatom a beállítást és a programokat Önnek és családjának.</p></div>
+<div class="st"><h3>Otthoni használat</h3><p>A bérlés teljes ideje alatt kereshet kérdéseivel, és szükség esetén módosítjuk a használati rendet.</p></div>
+<div class="st"><h3>Visszaadás vagy vásárlás</h3><p>A végén visszaadja, meghosszabbítja, vagy megvásárolja új készülékként, beszámítással.</p></div>
+</div>
+<div class="vs">
+<div><h3>Mikor jó választás a bérlés?</h3><ul><li>Vásárlás előtt szeretné a saját tapasztalatai alapján eldönteni</li><li>Átmeneti időszakra kell, például felkészülésre vagy edzőtáborra</li><li>Egy egyesület több sportolója használná egy-egy időszakban</li><li>Lovának vagy kutyájának szánná egy adott időszakra</li></ul></div>
+<div><h3>Mikor érdemes inkább vásárolni?</h3><ul><li>Ha tartósan, hónapokon át rendszeresen használná</li><li>Ha a család több tagja is napi rendszerességgel használná</li><li>Ha a bérlés alatt már meggyőződött arról, hogy beválik</li><li>Vásárláskor a bérleti díj egy része beszámít a vételárba</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#sport{background:#2b2118;color:#f7efe5}
+#sport h2,#sport h3{color:#fff}#sport .lead{color:#e6d6c2}
+#sport .two{align-items:start}
+.sp{display:grid;gap:14px}
+.sp div{background:#3a2d21;border-radius:18px;padding:18px 20px}
+.sp p{margin:0;color:#e6d6c2;font-size:15.5px}
+details{background:#3a2d21;border-radius:18px;padding:4px 20px;margin-top:6px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px;color:#fff}
+details p,details li{color:#e6d6c2;font-size:15px}
+details ol{padding-left:1.2em}
+#sport a{color:#ffb547}
+</style>
+<section id="sport"><div class="w two">
+<div>
+<h2>Sportolóknak és egyesületeknek</h2>
+<p class="lead">Az edzés és a pihenés egyensúlya legalább annyira fontos, mint maga az edzés. A BEMER a regenerációs rutin része lehet, otthon vagy az egyesület bázisán.</p>
+<p>Az amerikai FDA a BEMER Therapy System Evót egészséges lábizmok helyi vérkeringésének átmeneti fokozására, valamint egészséges izmok stimulálására engedélyezte, az izomteljesítmény javítása és megkönnyítése céljából.</p>
+<a class="btn p" href="#ajanlat" data-pick="egyesületi bérlés">Egyesületi ajánlatot kérek</a>
+</div>
+<div class="sp">
+<div><h3>Csapatoknak</h3><p>Több sportoló is használhatja egymás után, például edzőtáborban vagy versenyhéten.</p></div>
+<div><h3>Egyéni sportolóknak</h3><p>Otthoni használat alvás előtt vagy edzés után, a saját napirendbe illesztve.</p></div>
+<details><summary>Tudástár: a fasciális arcmasszázs és a sport</summary>
+<p>Az arc és az állkapocs kötőszöveti (fasciális) kezelése a fej–nyak régió feszességét célozza. Felmerült, hogy a rágóizmok lazítása, a nyugodtabb légzés és a paraszimpatikus („pihenő”) idegrendszeri állapot elősegítése a regenerációt is támogathatja.</p>
+<p>Fontos tudni: a kapcsolódó kutatások a fascia általános élettanával, a masszázs pulzusra és agyi aktivitásra gyakorolt hatásával, a fogak záródása és az egyensúly összefüggésével, illetve az orrmelléküregek nitrogén-monoxid-termelésével foglalkoznak. Közvetlenül az arcmasszázs sportteljesítményre gyakorolt hatását nem vizsgálták, ezért ez ma inkább ígéretes elképzelés, mint bizonyított eredmény.</p>
+<ol><li>Schleip, R. (2003). Fascial plasticity. J Bodyw Mov Ther, 7(1–2).</li><li>Julià-Sánchez, S. és mtsai (2019). Dental occlusion and body balance. J Oral Rehabil, 46(4).</li><li>Diego, M. A. és mtsai (2004). Massage therapy … effects on EEG and heart rate. Int J Neurosci, 114(1).</li><li>Stecco, C. és mtsai (2011). The fascia: the forgotten structure. Ital J Anat Embryol, 116(3).</li><li>Lundberg, J. O. (2008). Nitric oxide and the paranasal sinuses. Anat Rec, 291(11).</li></ol>
+</details>
+</div>
+</div></section>
+
+<style>
+.me{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.badge{aspect-ratio:1;border-radius:50%;background:var(--soft);display:grid;place-items:center;max-width:300px;width:100%;justify-self:center;border:6px solid var(--or)}
+.badge img{width:72%;height:auto}
+.pts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:18px}
+.pts div{border-radius:16px;padding:16px 18px;background:var(--soft)}
+.pts b{display:block}
+@media(max-width:820px){.me,.pts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="rolam"><div class="w me">
+<div class="badge"><img src="logo.png" alt="VitalHütte logó"></div>
+<div>
+<h2>Kitől kap tanácsot?</h2>
+<p class="lead">dr. Mihalik Orsolya vagyok, gyógyszerész és önálló BEMER-partner. A VitalHütte ott segít, ahol a kérdések felmerülnek: a döntés előtt, az első használatkor és utána is.</p>
+<div class="pts">
+<div><b>Gyógyszerészi szemlélet</b>Figyelek arra, kinek nem ajánlott a használat, és mikor kell előbb orvoshoz fordulni.</div>
+<div><b>Személyes betanítás</b>Az eszközt nem csak átadom: megmutatom, hogyan illeszthető a napirendbe.</div>
+<div><b>Nyílt tájékoztatás</b>Önálló BEMER-partnerként értékesítek, ezt a kezdetektől világosan jelzem.</div>
+<div><b>Elérhetőség</b>Kérdéseivel a vásárlás vagy a bérlés után is kereshet.</div>
+</div>
+</div>
+</div></section>
+
+<style>
+#biztonsag{background:var(--soft)}
+.warn{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.warn div{background:var(--card);border-radius:16px;padding:16px 18px;border-left:5px solid var(--red)}
+</style>
+<section id="biztonsag"><div class="w">
+<h2>Biztonság: mikor kell előbb orvossal egyeztetni?</h2>
+<p class="lead">A gyártó használati útmutatója több esetet sorol fel, amikor a BEMER nem használható, vagy csak orvosi egyeztetés után. A bemutatón ezeket mindig közösen átnézzük.</p>
+<div class="warn">
+<div><b>Aktív beültetett eszközök</b><br>Szívritmus-szabályozó (pacemaker), inzulinpumpa és más beültetett elektronikus eszközök.</div>
+<div><b>Várandósság</b><br>Terhesség alatt a használat biztonságosságát nem igazolták.</div>
+<div><b>Daganatos és súlyos betegségek</b><br>Folyamatos orvosi kezelést vagy gyógyszeres terápiát igénylő állapotok.</div>
+<div><b>Bizonyos gyógyszerek</b><br>Például tartósan szedett véralvadásgátlók vagy nagy dózisú kortikoszteroidok.</div>
+</div>
+<p class="note">A teljes és érvényes lista a készülék használati útmutatójában található. Ez az oldal tájékoztató jellegű, nem orvosi tanács.</p>
+</div></section>
+
+<style>
+.faq{max-width:860px;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:2px 20px;margin-bottom:10px}
+.faq summary{color:var(--ink)}
+.faq p{color:var(--mute);font-size:15.5px}
+</style>
+<section id="gyik"><div class="w">
+<h2>Gyakori kérdések</h2>
+<div class="faq" id="faq"></div>
+</div></section>
+
+<style>
+#ajanlat{background:var(--or);color:#24190f}
+#ajanlat h2{color:#24190f}
+.form{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:26px;margin-top:20px}
+.fcard{background:#fff;color:#2b2b2b;border-radius:24px;padding:26px}
+.fcard label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #e3d3bd;background:#fff;color:#2b2b2b;font:inherit;font-size:15px;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:#e3201e;background:#fff0ee;font-weight:700}
+.fcard input,.fcard select,.fcard textarea{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:12px;border:2px solid #e3d3bd;background:#fff;color:#2b2b2b;min-height:46px}
+.fcard textarea{min-height:90px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.out{margin-top:18px;background:#fff4e4;border-radius:14px;padding:14px 16px;white-space:pre-wrap;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.acts .btn.s{color:#2b2b2b}
+.msg{font-size:14px;margin-top:8px;min-height:1.4em;color:#6b4a1f}
+.vc{background:#fff;color:#2b2b2b;border-radius:24px;padding:26px;text-align:center}
+.vc img{width:100%;max-width:220px;height:auto;image-rendering:pixelated}
+.vc .tel{font-size:26px;font-weight:800;margin:10px 0 2px}
+@media(max-width:860px){.form{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="ajanlat"><div class="w">
+<h2>Kérjen ajánlatot vagy bemutatót</h2>
+<p style="font-size:18px">Állítsa össze kérését néhány kattintással. Az oldal megírja helyette az üzenetet, amelyet SMS-ben elküldhet, vagy kimásolhat.</p>
+<div class="form">
+<form class="fcard" id="f">
+<label>Mi érdekli?</label>
+<div class="chips" id="want"></div>
+<label>Kinek lenne?</label>
+<div class="chips" id="who"></div>
+<div class="row">
+<div><label for="dur">Bérlés esetén időtartam</label><select id="dur"><option value="">Még nem tudom</option><option>1 hét</option><option>2 hét</option><option>1 hónap</option><option>Hosszabb időszak</option></select></div>
+<div><label for="nm">Az Ön neve</label><input id="nm" autocomplete="name" placeholder="Név"></div>
+</div>
+<label for="nt">Megjegyzés (nem kötelező)</label>
+<textarea id="nt" placeholder="Például: mikor érhető el, melyik termék érdekli"></textarea>
+<div class="out" id="out" aria-live="polite"></div>
+<div class="acts"><a class="btn p" id="sms" href="sms:+36709494355">SMS küldése</a><button type="button" class="btn s" id="cp">Szöveg másolása</button></div>
+<div class="msg" id="msg"></div>
+</form>
+<div class="vc">
+<img src="qr.png" alt="QR-kód: dr. Mihalik Orsolya névjegye">
+<p style="margin:6px auto 0;font-size:14px;color:#66666a">Olvassa be a telefonjával a névjegy mentéséhez</p>
+<div class="tel"><a href="tel:+36709494355" style="color:#2b2b2b;text-decoration:none">+36 70 949 4355</a></div>
+<p style="margin:0 auto">dr. Mihalik Orsolya<br>gyógyszerész, önálló BEMER-partner</p>
+<a class="btn p" href="tel:+36709494355" style="margin-top:14px">Hívás</a>
+</div>
+</div>
+</div></section>
+
+<style>
+footer{background:#24190f;color:#d9c8b3;padding:34px 0;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{margin:0;max-width:80ch}
+</style>
+<footer><div class="w">
+<p><b style="color:#fff">VitalHütte</b> · dr. Mihalik Orsolya, gyógyszerész, önálló BEMER-partner · +36 70 949 4355</p>
+<p>A BEMER a BEMER Int. AG (Triesen, Liechtenstein) védjegye. A termék- és galériafotók forrása: BEMER Magyarország (Bemer Medicintechnika Kft.), <a href="https://www.bemer3000.hu/galeria.html" style="color:#ffb547">bemer3000.hu</a>. Az oldal tájékoztató jellegű, nem minősül orvosi tanácsnak, és nem helyettesíti az orvosi vizsgálatot vagy kezelést.</p>
+</div></footer>
+
+<script>
+{
+
+const O='#fe9602',Rd='#e3201e',K='#4d4d4f';
+const I={
+box:`<svg viewBox="0 0 64 64"><rect x="10" y="12" width="44" height="34" rx="8" fill="${K}"/><rect x="15" y="17" width="34" height="24" rx="3" fill="#fff"/><path d="M19 30h6l3-7 4 13 3-9 2 3h8" fill="none" stroke="${Rd}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="29" r="15" fill="none" stroke="${O}" stroke-width="0"/><rect x="24" y="46" width="16" height="8" rx="2" fill="${O}"/></svg>`,
+body:`<svg viewBox="0 0 64 64"><rect x="6" y="20" width="52" height="24" rx="6" fill="${O}"/><g fill="none" stroke="#fff" stroke-width="2">${[14,24,34,44].map(x=>`<circle cx="${x+3}" cy="27" r="3.4"/><circle cx="${x+3}" cy="37" r="3.4"/>`).join('')}</g></svg>`,
+bed:`<svg viewBox="0 0 64 64"><path d="M6 44V22M6 36h52v8" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/><rect x="10" y="28" width="46" height="8" rx="3" fill="${O}"/><circle cx="16" cy="25" r="5" fill="${K}"/><path d="M44 12a7 7 0 1 0 6 10 6 6 0 0 1-6-10z" fill="${Rd}"/></svg>`,
+pad:`<svg viewBox="0 0 64 64"><rect x="4" y="27" width="56" height="10" rx="5" fill="${O}"/><g fill="#fff">${[14,26,38,50].map(x=>`<circle cx="${x}" cy="32" r="2.6"/>`).join('')}</g><path d="M4 32c-2-6 2-10 6-10" fill="none" stroke="${K}" stroke-width="2.5"/></svg>`,
+spot:`<svg viewBox="0 0 64 64"><rect x="14" y="14" width="36" height="36" rx="10" fill="${O}"/><circle cx="32" cy="32" r="9" fill="none" stroke="#fff" stroke-width="3"/><circle cx="32" cy="32" r="3" fill="#fff"/><path d="M50 32h8" stroke="${K}" stroke-width="3" stroke-linecap="round"/></svg>`,
+sit:`<svg viewBox="0 0 64 64"><path d="M18 8h28v26H18z" fill="${K}" rx="4"/><rect x="12" y="32" width="40" height="10" rx="4" fill="${O}"/><path d="M18 42v14M46 42v14" stroke="${K}" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="37" r="3" fill="#fff"/></svg>`,
+light:`<svg viewBox="0 0 64 64"><rect x="18" y="18" width="28" height="28" rx="7" fill="${K}"/><g fill="${Rd}">${[24,32,40].flatMap(x=>[24,32,40].map(y=>`<circle cx="${x}" cy="${y}" r="2.4"/>`)).join('')}</g><g stroke="${O}" stroke-width="3" stroke-linecap="round"><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l5 5M47 47l5 5M52 12l-5 5M12 52l5-5"/></g></svg>`,
+horse:`<svg viewBox="0 0 64 64"><path d="M14 56V38c0-11 5-19 13-24l-3-6 8 3c9 3 14 11 14 19l-8 3-5-6-3 11v18z" fill="${K}"/><path d="M18 38c6-4 16-4 22 0v8H18z" fill="${O}"/><circle cx="38" cy="19" r="2" fill="#fff"/></svg>`,
+cuff:`<svg viewBox="0 0 64 64"><path d="M26 6h12v52H26z" fill="${K}"/><rect x="20" y="22" width="24" height="22" rx="5" fill="${O}"/><g fill="#fff"><circle cx="32" cy="27" r="2.4"/><circle cx="32" cy="33" r="2.4"/><circle cx="32" cy="39" r="2.4"/></g></svg>`,
+dog:`<svg viewBox="0 0 64 64"><rect x="6" y="42" width="52" height="10" rx="5" fill="${O}"/><path d="M14 42V30l8-7h18l8-12 5 3-3 13v15z" fill="${K}"/><circle cx="47" cy="19" r="2" fill="#fff"/></svg>`,
+liv:`<svg viewBox="0 0 64 64"><rect x="12" y="20" width="14" height="34" rx="4" fill="${O}"/><rect x="15" y="12" width="8" height="9" rx="2" fill="${K}"/><circle cx="44" cy="34" r="13" fill="${K}"/><circle cx="44" cy="34" r="8" fill="${Rd}"/><g stroke="${O}" stroke-width="2.5" stroke-linecap="round"><path d="M44 14v-5M58 34h5M54 20l3-3"/></g></svg>`
+};
+const C=[
+{k:'Szettek',d:'A szettek a B.Box Evo vezérlőből és különböző applikátorokból állnak. A Basic a belépő, a Premium a legteljesebb otthoni csomag.',cmp:1,p:[
+ {i:'box',n:'B.Box Evo vezérlő',t:'Minden Evo-szett lelke',w:1,d:'A vezérlő állítja elő a BEMER-jelet, és ezen választja ki a programot és az intenzitást. Két applikátor csatlakoztatható hozzá egyszerre, így két személy is használhatja párhuzamosan, a saját intenzitásán.',f:['Hét colos, nagy felbontású érintőképernyő','A kijelzőt körülölelő fénygyűrű színekkel jelzi az állapotot','Mágneses csatlakozók, mágnessel rögzülő állvány vagy fali tartó','Akkumulátoros állvánnyal vezeték nélkül is használható','Alvóprogram és nyugtató zene a kezelésekhez'],s:[['Applikátor egyszerre','2 db'],['Kijelző','7″ érintőképernyő'],['Besorolás (EU)','IIa osztályú orvostechnikai eszköz']],pz:'Szettek része'},
+ {i:'body',n:'BEMER Basic-Set Evo',t:'Belépő a BEMER világába',d:'Mindent tartalmaz, ami a napi teljes testes használathoz kell. Később bármikor bővíthető további applikátorokkal.',f:['B.Box Evo vezérlő','B.Body Evo teljes test applikátor','Evo állvány és tápegység'],pz:'3 590 €',pick:'Basic-Set Evo'},
+ {i:'bed',n:'BEMER Classic-Set Evo',t:'Választható: fotelben vagy ágyban',d:'A teljes testes applikátornál eldöntheti, hogy a fotelben, kanapén használható B.Body vagy az ágyba simuló B.Bed változatot kéri. Helyi applikátorok is tartoznak hozzá.',f:['B.Box Evo vezérlő','B.Body Evo vagy B.Bed Evo','B.Pad Evo és B.Spot Evo helyi applikátorok','B.Grip Evo tartó'],pz:'4 490 €',pick:'Classic-Set Evo'},
+ {i:'box',n:'BEMER Premium-Set Evo',t:'A teljes otthoni csomag',w:1,d:'Teljes test és ágy, helyi kezelés és akkumulátoros állvány egy csomagban. Annak ajánlom, aki a család több tagjával, több helyzetben is rendszeresen használná.',f:['B.Box Evo vezérlő','B.Body Evo és B.Bed Evo','B.Pad Evo és B.Spot Evo','B.Grip Evo tartó és rögzítőpánt','Akkumulátoros állvány és tápegység'],pz:'4 790 €',pick:'Premium-Set Evo'}
+]},
+{k:'Applikátorok',d:'Az applikátorok juttatják el a jelet a testhez. Külön is megvásárolhatók, ha meglévő szettjét bővítené.',p:[
+ {i:'body',n:'B.Body Evo',t:'Teljes test applikátor',d:'Puha habmagos matrac fotelre, kanapéra vagy pihenőágyra, de az alvóprogrammal ágyban is használható. Összehajtva könnyen tárolható és vihető.',s:[['Méret','152 × 59 × 3 cm'],['Tömeg','1,9 kg'],['Rézspulák','16 db'],['Átlagos fluxussűrűség','≈ 35 μT, plus módban ≈ 50 μT'],['Anyag','100% PES']],pz:'749 €',pick:'B.Body Evo'},
+ {i:'bed',n:'B.Bed Evo',t:'Teljes test applikátor ágyba',d:'Vékony, légáteresztő szövet, amelybe a tekercseket belehímezték, így alvás közben észre sem veszi. Az alvóprogramhoz ideális.',s:[['Méret','190 × 90 × 1 cm'],['Tömeg','1,97 kg'],['Rézspulák','16 db'],['Átlagos fluxussűrűség','≈ 35 μT, plus módban ≈ 50 μT'],['Anyag','100% PES']],pz:'849 €',pick:'B.Bed Evo'},
+ {i:'pad',n:'B.Pad Evo',t:'Rugalmas helyi applikátor',d:'Hosszú, hajlékony öv, amely vállra, derékra, csípőre vagy a lábak mentén is felhelyezhető. Tépőzáras hosszabbítóval bővíthető.',s:[['Méret','133 × 15 × 0,8 cm'],['Tömeg','0,33 kg'],['Rézspulák','4 db'],['Átlagos fluxussűrűség','≈ 100 μT, plus módban ≈ 150 μT']],pz:'429 €',pick:'B.Pad Evo'},
+ {i:'spot',n:'B.Spot Evo',t:'Pontszerű helyi kezelés',d:'Kis méretű modul egy-egy kisebb testrészre. A B.Grip Evo tartóval rögzíthető.',s:[['Méret','12,1 × 12,1 × 2,5 cm'],['Rézspulák','1 db'],['Tartozék','B.Grip Evo (külön: 189 €)']],pz:'249 €',pick:'B.Spot Evo'},
+ {i:'sit',n:'B.Sit Evo',t:'Ülőpárna irodába, autóba, otthonra',d:'Memóriahabos ülőpárna, amely mindkét oldalán sugároz. Annak ajánlom, aki napja nagy részét ülve tölti, akár kerekesszékben.',s:[['Méret','44 × 36,7 × 5 cm'],['Tömeg','1,88 kg'],['Rézspulák','1 db'],['Átlagos fluxussűrűség','≈ 100 μT, plus módban ≈ 150 μT']],pz:'649 €',pick:'B.Sit Evo'},
+ {i:'box',n:'Kiegészítők',t:'Mobilitás és kényelem',d:'A meglévő rendszer kényelmesebbé és hordozhatóbbá tehető.',f:['Akkumulátoros állvány – 319 €','Fali tartó – 79 €','Autós tápegység – 109 €','Hosszabbító kábel – 79 €','Mosható huzat B.Body és B.Pad Evóhoz – 59 € / 49 €'],pz:'79 €-tól',pick:'kiegészítő'}
+]},
+{k:'Fényterápia',d:'Az Evo rendszer alacsony intenzitású fényterápiás (LLLT) modulokkal bővíthető, elsősorban a bőr megjelenésének ápolására.',p:[
+ {i:'light',n:'BEMER Light Pack Evo',t:'Két fénymodul és védőszemüveg',w:1,d:'A B.Light Clear Evo rövidebb hullámhosszú kék és vörös fénnyel a bőr felszínét célozza. A B.Light Restore Evo vörös és infravörös fényt kombinál, amely mélyebbre hatol. Mindkettő a B.Box Evóhoz csatlakozik, arcon való használathoz védőszemüveg jár.',s:[['Tartalom','B.Light Clear Evo, B.Light Restore Evo, védőszemüveg'],['LED-ek száma','100 db modulonként'],['Clear hullámhossz','465 nm és 645 nm'],['Méret / tömeg','12,1 × 12,1 × 2,5 cm, 0,12 kg']],pz:'849 €',pick:'Light Pack Evo'}
+]},
+{k:'Lovaknak',d:'A lovas termékcsalád saját, akkumulátoros vezérlővel működik, így az istállóban, versenyhelyszínen vagy szállítás közben is használható.',p:[
+ {i:'horse',n:'BEMER Horse Set',t:'Takaró és két lábapplikátor',d:'Teljes testes takaró és két mandzsetta a mellső és hátsó lábakra. A takaró hossza fokozatmentesen állítható, így bármilyen méretű lóra illeszthető. A szetthez hordtáska és izzasztótakaró is jár.',s:[['Takaró spulái','19 db'],['Mandzsetták','3-3 spula'],['Takaró fluxussűrűsége','≈ 35 μT (max. fokozat)'],['Takaró tömege','3,3 kg'],['Vezérlés','Beépített, akkumulátoros']],pz:'4 490 €',pick:'Horse Set'},
+ {i:'horse',n:'BEMER Perfect Horse Duo',t:'Takaró és nyakapplikátor',d:'A takarót a nyakapplikátorral kombinálja, így a hát mellett a mar és a nyak is lefedett. A két elem pánttal összekapcsolható.',s:[['Nyakapplikátor spulái','12 db'],['Akkumulátor','7,2 V, 2350 mAh (nyakapplikátor)']],pz:'4 290 €',pick:'Perfect Horse Duo'},
+ {i:'horse',n:'BEMER Horse Premium',t:'A legteljesebb lovas csomag',d:'Lótartóknak, akik a teljes lovas eszközpalettát egyben szeretnék. A pontos tartalmat ajánlatkéréskor megerősítem.',pz:'6 500 €',pick:'Horse Premium'},
+ {i:'cuff',n:'Lovas elemek külön',t:'Bővítés vagy pótlás',d:'A lovas rendszer elemei önállóan is megvásárolhatók.',f:['Lábapplikátorok (Cuffs) – 2 750 €','Lótakaró – 2 490 €','Nyakapplikátor – 2 350 €','Hordtáska – 219 €, izzasztótakaró – 190 €'],pz:'190 €-tól',pick:'lovas elem'}
+]},
+{k:'Kutyáknak',d:'A BEMER Dog Line vezeték nélküli, akkumulátoros rendszer. Két méretben (alap és max) és két színben (sötétszürke, narancs) kapható.',p:[
+ {i:'dog',n:'BEMER Dog Basic',t:'A kutya saját fekhelyén',d:'Vékony alapmatrac, amely becsúsztatható a kutya meglévő fekhelye alá, így a kezelés a megszokott alvóhelyén történik.',f:['B.Control Dog akkumulátoros vezérlő érintőgombokkal','Legalább egyhetes üzemidő, gyorstöltés','Több előre beállított program'],pz:'1 490 € / max: 1 690 €',pick:'Dog Basic'},
+ {i:'dog',n:'BEMER Dog Comfort',t:'Saját kényelmes fekhellyel',d:'Az alapcsomagot habmagos, nedvességálló huzatú Comfort matraccal és távirányítóval egészíti ki, így a kezelés távolról is indítható.',f:['Minden, ami a Dog Basicben','Comfort Mat Dog habmaggal, színben illő huzattal','Távirányító'],pz:'1 790 € / max: 1 990 €',pick:'Dog Comfort'}
+]},
+{k:'LIVATY',d:'A LIVATY a BEMER wellness-családja: a Lume fénykészülék és hozzá illő szérumok mindennapos bőrápoláshoz.',p:[
+ {i:'liv',n:'LIVATY Lume & Care Set',t:'Fénykészülék három szérummal',w:1,d:'A Lume három fényprogramot kínál, mindegyikhez saját szérum tartozik. A szérumok vegánok, állatkísérlet nélkül készülnek, és nem tartalmaznak szilikont, parabént, ásványi olajat, mikroműanyagot és illatanyagot.',s:[['Vörös + Early Care','Érzékeny bőrre, a bőröregedés első jeleire'],['Kék + Recovery','Kombinált, pattanásra hajlamos, stresszes bőrre'],['Borostyán + Timeless Skin','Érett bőrre']],pz:'890 €',pick:'LIVATY Lume & Care Set'},
+ {i:'liv',n:'LIVATY szérumok',t:'Utántöltés vagy önálló használat',d:'Early Care, Recovery és Timeless Skin szérum egyenként vagy hármas, takarékos Eco Bundle kiszerelésben.',f:['Egy darab – 119 €','Eco Bundle (3 db) – 300 €'],pz:'119 €-tól',pick:'LIVATY szérum'}
+]}
+];
+const CM=[['B.Box Evo vezérlő',1,1,1],['B.Body Evo','1','választható','1'],['B.Bed Evo',0,'választható',1],['B.Pad Evo',0,1,1],['B.Spot Evo és B.Grip Evo',0,1,1],['Akkumulátoros állvány',0,0,1]];
+const cats=document.getElementById('cats'),pl=document.getElementById('plist'),ci=document.getElementById('cintro'),cmp=document.getElementById('cmp');
+document.getElementById('cmpb').innerHTML=CM.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(v=>`<td>${v===0?'<span class="n">–</span>':(v===1||v==='1')?'<span class="y" aria-label="igen">✓</span>':v}</td>`).join('')}</tr>`).join('');
+const IM={'B.Box Evo vezérlő':'box','BEMER Basic-Set Evo':'basic','BEMER Classic-Set Evo':'classic','BEMER Premium-Set Evo':'premium','B.Body Evo':'body','B.Bed Evo':'bed','B.Pad Evo':'pad','B.Spot Evo':'spot','B.Sit Evo':'sit','Kiegészítők':'access','BEMER Light Pack Evo':'light','BEMER Horse Set':'horse','BEMER Perfect Horse Duo':'horseduo','BEMER Horse Premium':'horsepremium','Lovas elemek külön':'cuff','BEMER Dog Basic':'dog','BEMER Dog Comfort':'dogcomfort','LIVATY Lume & Care Set':'livaty','LIVATY szérumok':'serum'};
+const SV=['livaty','serum'];const src=k=>SV.includes(k)?`img/${k}.svg`:`foto/${k}.jpg`;
+const card=p=>`<article class="pc${p.w?' wide':''}"><figure class="fig"><img class="pim" src="${src(IM[p.n])}" alt="${SV.includes(IM[p.n])?'Illusztráció':'Fotó'}: ${p.n}">${SV.includes(IM[p.n])?'':'<figcaption>Fotó: BEMER Magyarország, bemer3000.hu</figcaption>'}</figure><div><h3>${p.n}</h3><div class="tl">${p.t}</div><p>${p.d}</p>${p.f?`<ul class="ft">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${p.s?`<details><summary>Műszaki adatok</summary><dl>${p.s.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl></details>`:''}<div class="foot"><span class="pz">${p.pz}</span>${p.pick?`<a class="btn s" href="#ajanlat" data-pick="${p.pick}">Érdekel</a>`:''}</div></div></article>`;
+const showC=i=>{for(const b of cats.children)b.setAttribute('aria-selected',b.dataset.i==i);const c=C[i];ci.textContent=c.d;pl.innerHTML=c.p.map(card).join('');cmp.hidden=!c.cmp};
+cats.innerHTML=C.map((c,i)=>`<button role="tab" data-i="${i}">${c.k}</button>`).join('');
+cats.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showC(+b.dataset.i)});
+cats.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;const bs=[...cats.children],i=bs.indexOf(document.activeElement);if(i<0)return;const j=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[j].focus();showC(j)});
+showC(0);
+
+// Bérlési feltételek — itt módosítható minden díj és feltétel
+const R={
+ pk:[
+  ['Leggyakoribb','BEMER Evo szett','100 000 Ft','/ hónap','B.Box Evo vezérlő, B.Body Evo teljes test applikátor és helyi applikátor',['Havi díj, igény szerint hosszabbítható','Fényterápiás kiegészítő felár ellenében','Az első havi díj beszámít a vételárba'],'bérlés: Evo szett',1],
+  ['Sportnak','Egyesületi bérlés','Egyedi ajánlat','','Edzőtáborra, versenyidőszakra vagy egy csapat több tagjának',['Több sportoló is használhatja egymás után','Helyszíni betanítás a csapatnak','Időtartam a programhoz igazítva'],'egyesületi bérlés'],
+  ['Állatoknak','Ló- és kutyaszettek','Egyedi ajánlat','','BEMER Horse Set lovaknak, BEMER Dog takarók kutyáknak',['Rövidebb, heti időszakokra is','Betanítás az állat gazdájának','Felrakás és használat bemutatása'],'bérlés: ló vagy kutya']
+ ],
+ terms:[
+  ['Kaució nélkül','Egyedi elbírálással, a bérleti szerződés alapján.'],
+  ['Ingyenes konzultáció','Minden bérlés előtt átnézzük, nincs-e akadálya a használatnak.'],
+  ['Betanítás és támogatás','Átadáskor személyes betanítás, utána a bérlés végéig elérhető vagyok.'],
+  ['Beszámítás','Ha új készüléket vásárol, az első havi bérleti díj beszámít a vételárba.']
+ ]
+};
+document.getElementById('pk').innerHTML=R.pk.map(p=>`<div class="pkc${p[7]?' hl':''}"><div class="tag">${p[0]}</div><h3>${p[1]}</h3><div class="fee">${p[2]} <small>${p[3]}</small></div><div class="sub">${p[4]}</div><ul>${p[5].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p[7]?'p':'s'}" href="#ajanlat" data-pick="${p[6]}">Ajánlatot kérek</a></div>`).join('');
+document.getElementById('terms').innerHTML=R.terms.map(t=>`<div class="tm"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
+
+const ic={
+home:'<svg viewBox="0 0 48 48"><path d="M24 6 42 20v22H6V20z" fill="#fe9602"/><path d="M17 26a5 5 0 0 1 7-1 5 5 0 0 1 7 1c0 6-7 10-7 10s-7-4-7-10z" fill="#e3201e"/></svg>',
+run:'<svg viewBox="0 0 48 48"><circle cx="30" cy="9" r="5" fill="#e3201e"/><path d="M14 20l10-4 6 8 8 2M24 16l-4 12 8 6-4 10M20 28l-8 8" fill="none" stroke="#fe9602" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+horse:'<svg viewBox="0 0 48 48"><path d="M14 42V28c0-8 4-14 10-18l-2-4 6 2c6 2 10 8 10 14l-6 2-4-4-2 8v14z" fill="#fe9602"/><circle cx="30" cy="14" r="2" fill="#24190f"/></svg>',
+dog:'<svg viewBox="0 0 48 48"><path d="M10 40V26l6-6h16l6-10 4 2-2 10v18h-6v-8H16v8z" fill="#fe9602"/><circle cx="36" cy="16" r="2" fill="#24190f"/><path d="M6 24l6 2" stroke="#e3201e" stroke-width="3" stroke-linecap="round"/></svg>',
+spark:'<svg viewBox="0 0 48 48"><path d="M24 4l4 14 14 6-14 6-4 14-4-14-14-6 14-6z" fill="#fe9602"/><circle cx="38" cy="10" r="4" fill="#e3201e"/></svg>'
+};
+const aud=[
+['foto/a-home.jpg','Otthon, a családnak','Esti vagy reggeli használat fekve, előre beállított programokkal, akár alvás közben.'],
+['foto/a-sport.jpg','Sportolók és egyesületek','A regenerációs rutin része lehet egyéni sportolóknak és csapatoknak, bérelve is.'],
+['foto/a-horse.jpg','Lótartók','Lótakaró, nyak- és lábapplikátorok a lovak számára kifejlesztett BEMER-termékcsaládban.'],
+['foto/a-dog.jpg','Kutyatulajdonosok','Kutyáknak szánt BEMER-takarók több méretben és színben.'],
+['img/livaty.svg','Szépségápolás','A LIVATY wellness-termékcsalád fényterápiás eszközei és szérumai.']
+];
+document.getElementById('aud').innerHTML=aud.map(a=>`<div class="au"><figure style="margin:0;position:relative"><img src="${a[0]}" alt="" loading="lazy"></figure><div><h3>${a[1]}</h3><p>${a[2]}</p></div></div>`).join('');
+
+const P={
+'Ember':[
+['BEMER Premium-Set Evo','A legteljesebb otthoni szett',4790,1],
+['BEMER Classic-Set Evo','B.Body vagy B.Bed teljes test applikátorral',4490],
+['BEMER Basic-Set Evo','Belépő szett: B.Box Evo vezérlő és B.Body Evo',3590],
+['BEMER Light Pack Evo','Fényterápiás kiegészítő csomag',849],
+['B.Sit Evo','Applikátor ülő használathoz',649]],
+'Kiegészítők':[
+['B.Bed Evo','Teljes test applikátor ágyba',849],['B.Body Evo','Teljes test applikátor',749],['B.Pad Evo','Univerzális helyi applikátor',429],['Battery Stand B.Box Evo','Akkumulátoros állvány',319],['B.Spot Evo','Pontszerű helyi applikátor',249],['B.Grip Evo','Tartómodul a B.Spot Evóhoz',189],['Távirányító','Remote Control',119]],
+'Wellness':[
+['LIVATY Lume & Care Set','Fény- és bőrápoló szett',890,1],['LIVATY Lume & Care Set Eco Bundle','Early Care, Recovery vagy Timeless Skin változat',890],['LIVATY szérum Eco Bundle','Recovery, Timeless Skin vagy Early Bird',300],['LIVATY szérum','Early Care, Recovery vagy Timeless Skin',119]],
+'Ló':[
+['BEMER Horse Premium','A legteljesebb lovas készlet',6500,1],['BEMER Horse Set','Alap lovas készlet',4490],['BEMER Perfect Horse Duo','Kétrészes lovas csomag',4290],['Cuffs','Lábapplikátorok',2750],['Horse Blanket','Lótakaró',2490],['Neck Applicator','Nyakapplikátor',2350]],
+'Kutya':[
+['BEMER Dog Comfort max','Sötétszürke vagy narancs',1990,1],['BEMER Dog Comfort','Sötétszürke vagy narancs',1790],['BEMER Dog Basic max','Sötétszürke vagy narancs',1690],['BEMER Dog Basic','Sötétszürke vagy narancs',1490]]
+};
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' €';
+const tabs=document.getElementById('tabs'),pr=document.getElementById('prices');
+const show=k=>{
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.k===k);
+ pr.innerHTML=P[k].map(p=>`<div class="pr${p[3]?' top':''}"><div class="nm">${p[0]}</div><div class="ds">${p[1]}</div><div class="pz">${fmt(p[2])}</div></div>`).join('');
+};
+tabs.innerHTML=Object.keys(P).map(k=>`<button role="tab" data-k="${k}">${k}</button>`).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+tabs.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;const bs=[...tabs.children],i=bs.indexOf(document.activeElement);if(i<0)return;const j=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[j].focus();show(bs[j].dataset.k)});
+show('Ember');
+
+const faq=[
+['Gyógyítja a BEMER a betegségeket?','Nem. A BEMER a mikrokeringés támogatására szolgáló kiegészítő eszköz, nem helyettesíti az orvosi diagnózist és kezelést. Betegség esetén mindig kérje kezelőorvosa véleményét.'],
+['Kipróbálhatom vásárlás előtt?','Igen. Kérjen bemutatót, vagy béreljen ki egy készüléket, hogy otthon tapasztalja meg a rendszeres használatot.'],
+['Mennyibe kerül a bérlés?','A BEMER Evo szett bérleti díja havi 100 000 Ft. Egyesületi, lovas és kutyás bérlésre egyedi ajánlatot adok. Kaució nincs, az első havi díj pedig vásárláskor beszámít a vételárba.'],['Mennyi ideig érdemes bérelni?','A legtöbben egy hónappal kezdik, majd szükség szerint hosszabbítanak. A rendszeres, napi használat ad valódi tapasztalatot.'],['Használhatja a család többi tagja is?','Igen. A betanításon a családtagok is részt vehetnek, és bárki használhatja, akinél nincs akadálya a használatnak.'],['Mi történik, ha nem válik be?','A bérlési időszak végén egyszerűen visszaadja a készüléket. Vásárlási kötelezettség nincs.'],
+['Miért euróban vannak az árak?','Az oldalon a BEMER hivatalos európai árlistájának euróban megadott, áfát tartalmazó árai szerepelnek. A forintos árról és az aktuális ajánlatokról személyesen tájékoztatom.'],
+['Mennyi idő egy alkalom?','A készülék előre beállított programokkal működik. A megfelelő programot és használati rendet a betanításkor közösen állítjuk be.'],
+['Egyesületként is bérelhetünk?','Igen. Csapatoknak, edzőtáborokra vagy versenyidőszakra is készítek ajánlatot.'],
+['Állatoknak is van megoldás?','Igen. A BEMER lovaknak és kutyáknak külön termékcsaládot kínál, ezek árai az Árak részben láthatók.']
+];
+document.getElementById('faq').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+const W=['bemutató','kipróbálás','bérlés: Evo szett','egyesületi bérlés','bérlés: ló vagy kutya','vásárlás','információ'],H=['magamnak','családtagnak','sportolóként','egyesületnek','lónak','kutyának'];
+const st={want:new Set(),who:new Set()};
+const mk=(id,arr,key)=>{const el=document.getElementById(id);el.innerHTML=arr.map(t=>`<button type="button" aria-pressed="false" data-v="${t}">${t}</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;st[key].has(v)?st[key].delete(v):st[key].add(v);b.setAttribute('aria-pressed',st[key].has(v));upd()})};
+mk('want',W,'want');mk('who',H,'who');
+const out=document.getElementById('out'),sms=document.getElementById('sms'),msg=document.getElementById('msg');
+const text=()=>{
+ const nm=document.getElementById('nm').value.trim(),d=document.getElementById('dur').value,nt=document.getElementById('nt').value.trim();
+ let t='Kedves Orsolya!\n\n';
+ t+=st.want.size?`Érdeklődöm: ${[...st.want].join(', ')}`:'Érdeklődöm a BEMER iránt';
+ if(st.who.size)t+=` (${[...st.who].join(', ')})`;
+ t+='.';
+ if(d)t+=`\nBérlés tervezett időtartama: ${d}.`;
+ if(nt)t+=`\n${nt}`;
+ t+='\n\nKöszönöm!'+(nm?`\n${nm}`:'');
+ return t;
+};
+const upd=()=>{const t=text();out.textContent=t;sms.href='sms:+36709494355?body='+encodeURIComponent(t)};
+document.getElementById('f').addEventListener('input',upd);
+document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
+document.getElementById('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());msg.textContent='Kimásolva. Illessze be SMS-be, e-mailbe vagy üzenetküldőbe.'}catch(e){msg.textContent='A másolás itt nem sikerült. Jelölje ki és másolja ki a fenti szöveget.'}});
+sms.addEventListener('click',()=>{msg.textContent='Ha nem nyílt meg az üzenetküldő, hívja a +36 70 949 4355 számot, vagy másolja ki a szöveget.'});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(!a)return;const v=a.dataset.pick;if(!st.want.has(v)){st.want.add(v);const b=document.querySelector(`#want [data-v="${v}"]`);if(b)b.setAttribute('aria-pressed','true');upd()}});
+upd();
+const gs=document.getElementById('gs'),gstep=d=>gs.scrollBy({left:d*gs.clientWidth*.8,behavior:'smooth'});
+document.getElementById('gp').addEventListener('click',()=>gstep(-1));document.getElementById('gn').addEventListener('click',()=>gstep(1));
+gs.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='ArrowLeft')gstep(-1)});
+}
+</script>
+</body>
+</html>
