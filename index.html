@@ -34,8 +34,12 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 <header><div class="w">
 <a href="#top" aria-label="VitalHütte – vissza az elejére"><img src="logo.png" alt="VitalHütte logó"></a>
 <nav aria-label="Fő navigáció"><a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#termekek">Termékek</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a></nav>
-<a class="btn p" href="#ajanlat">Ajánlatkérés</a>
-</div></header>
+<a class="btn p hd-cta" href="#ajanlat">Ajánlatkérés</a>
+<button class="burger" id="burger" type="button" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+</div>
+<nav class="mnav" id="mnav" aria-label="Mobil navigáció" hidden>
+<a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#kinek">Kinek szól?</a><a href="#termekek">Termékek</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a><a href="#ajanlat">Kapcsolat</a>
+</nav></header>
 
 <style>
 #top{background:var(--or);color:#2b2118;padding:56px 0 64px;position:relative;overflow:hidden}
@@ -79,7 +83,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 <section id="utak"><div class="w">
 <h2>Három út, egy cél: kipróbálni, mielőtt döntene</h2>
 <p class="lead">Nem kell rögtön vásárolnia. Válassza azt a formát, amely most a legjobban illik az életéhez.</p>
-<div class="paths">
+<p class="swipe" hidden>Lapozzon oldalra a további kártyákért →</p><div class="paths">
 <div class="path"><div class="n">Ismerkedés</div><h3>Bemutató és kipróbálás</h3><ul><li>Személyes vagy telefonos előzetes beszélgetés</li><li>A készülék működésének bemutatása</li><li>Közösen átnézzük, kinek nem ajánlott a használat</li></ul><a class="btn s" href="#ajanlat" data-pick="kipróbálás">Időpontot kérek</a></div>
 <div class="path hl"><div class="n">Rugalmas</div><h3>Bérlés</h3><ul><li>Otthoni használat a saját napirendjében</li><li>Átadás, betanítás és beállítás</li><li>Havi díjas, kaució nélkül, beszámítással</li></ul><a class="btn p" href="#ajanlat" data-pick="bérlés: Evo szett">Bérlési ajánlatot kérek</a></div>
 <div class="path"><div class="n">Hosszú távon</div><h3>Vásárlás</h3><ul><li>Segítség a megfelelő szett kiválasztásában</li><li>Ember, ló és kutya számára is elérhető termékek</li><li>Átadás után is elérhető vagyok kérdésekkel</li></ul><a class="btn s" href="#ajanlat" data-pick="vásárlás">Vásárlási tanácsot kérek</a></div>
@@ -140,7 +144,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 <section id="kinek"><div class="w">
 <h2>Kinek szól?</h2>
 <p class="lead">A BEMER-termékcsalád embereknek, lovaknak és kutyáknak is kínál megoldást, kiegészítve wellness-termékekkel.</p>
-<div class="aud" id="aud"></div>
+<p class="swipe" hidden>Lapozzon oldalra a további kártyákért →</p><div class="aud" id="aud"></div>
 </div></section>
 
 <style>
@@ -188,7 +192,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 <div class="cmp" id="cmp" hidden>
 <h3>Melyik szett mit tartalmaz?</h3>
 <table><thead><tr><th>Elem</th><th>Basic-Set Evo</th><th>Classic-Set Evo</th><th>Premium-Set Evo</th></tr></thead><tbody id="cmpb"></tbody><tfoot><tr><td>Listaár</td><td>3 590 €</td><td>4 490 €</td><td>4 790 €</td></tr></tfoot></table>
-<p class="note" style="margin-bottom:0">A szettek tartalma forgalmazónként és akciónként eltérhet. Vásárlás előtt a pontos tartalmat írásban is megerősítem.</p>
+<p class="note" style="margin-bottom:0">Az „opció” azt jelenti, hogy a Classic-Set Evo a B.Body vagy a B.Bed változattal kérhető. A szettek tartalma forgalmazónként és akciónként eltérhet. Vásárlás előtt a pontos tartalmat írásban is megerősítem.</p>
 </div>
 <p class="note">A műszaki adatok a BEMER hivatalos termékoldalairól és használati útmutatójából származnak. A fotók forrása: BEMER Magyarország, <a href="https://www.bemer3000.hu/galeria.html">bemer3000.hu</a>. Az árak a 26.1-es európai árlista bruttó euróárai.</p>
 </div></section>
@@ -259,7 +263,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 <section id="berles"><div class="w">
 <h2>Bérlés: próbálja ki otthon, kötelezettség nélkül</h2>
 <p class="lead">Havi díjas bérlés, átadással, betanítással és folyamatos támogatással. Ha később a vásárlás mellett dönt, a bérleti díj egy része beszámít a vételárba.</p>
-<div class="pk" id="pk"></div>
+<p class="swipe" hidden>Lapozzon oldalra a további kártyákért →</p><div class="pk" id="pk"></div>
 <div class="terms" id="terms"></div>
 <h3 style="margin-top:44px;font-size:24px">A bérlés menete</h3>
 <div class="steps">
@@ -467,7 +471,7 @@ const C=[
  {i:'liv',n:'LIVATY szérumok',t:'Utántöltés vagy önálló használat',d:'Early Care, Recovery és Timeless Skin szérum egyenként vagy hármas, takarékos Eco Bundle kiszerelésben.',f:['Egy darab – 119 €','Eco Bundle (3 db) – 300 €'],pz:'119 €-tól',pick:'LIVATY szérum'}
 ]}
 ];
-const CM=[['B.Box Evo vezérlő',1,1,1],['B.Body Evo','1','választható','1'],['B.Bed Evo',0,'választható',1],['B.Pad Evo',0,1,1],['B.Spot Evo és B.Grip Evo',0,1,1],['Akkumulátoros állvány',0,0,1]];
+const CM=[['B.Box Evo vezérlő',1,1,1],['B.Body Evo','1','opció','1'],['B.Bed Evo',0,'opció',1],['B.Pad Evo',0,1,1],['B.Spot Evo és B.Grip Evo',0,1,1],['Akkumulátoros állvány',0,0,1]];
 const cats=document.getElementById('cats'),pl=document.getElementById('plist'),ci=document.getElementById('cintro'),cmp=document.getElementById('cmp');
 document.getElementById('cmpb').innerHTML=CM.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(v=>`<td>${v===0?'<span class="n">–</span>':(v===1||v==='1')?'<span class="y" aria-label="igen">✓</span>':v}</td>`).join('')}</tr>`).join('');
 const IM={'B.Box Evo vezérlő':'box','BEMER Basic-Set Evo':'basic','BEMER Classic-Set Evo':'classic','BEMER Premium-Set Evo':'premium','B.Body Evo':'body','B.Bed Evo':'bed','B.Pad Evo':'pad','B.Spot Evo':'spot','B.Sit Evo':'sit','Kiegészítők':'access','BEMER Light Pack Evo':'light','BEMER Horse Set':'horse','BEMER Perfect Horse Duo':'horseduo','BEMER Horse Premium':'horsepremium','Lovas elemek külön':'cuff','BEMER Dog Basic':'dog','BEMER Dog Comfort':'dogcomfort','LIVATY Lume & Care Set':'livaty','LIVATY szérumok':'serum'};
@@ -577,6 +581,45 @@ const gs=document.getElementById('gs'),gstep=d=>gs.scrollBy({left:d*gs.clientWid
 document.getElementById('gp').addEventListener('click',()=>gstep(-1));document.getElementById('gn').addEventListener('click',()=>gstep(1));
 gs.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='ArrowLeft')gstep(-1)});
 }
+</script>
+
+<div class="mbar" aria-label="Gyors kapcsolat"><a class="btn s" href="tel:+36709494355">Hívás</a><a class="btn p" href="#ajanlat">Ajánlatkérés</a></div>
+<style>
+html{-webkit-text-size-adjust:100%}a,button{-webkit-tap-highlight-color:transparent}
+.burger,.mnav,.mbar{display:none}
+@media(max-width:760px){
+ section{padding:48px 0}.w{padding:0 16px}
+ h2{font-size:28px}.lead{font-size:16.5px}
+ header .w{height:58px;gap:10px}header img{height:40px}
+ .hd-cta{display:none!important}
+ .burger{display:grid;gap:5px;align-content:center;justify-items:center;width:46px;height:46px;border-radius:12px;border:0;background:var(--soft);cursor:pointer;margin-left:auto}
+ .burger span{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+ .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0}.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+ .mnav:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px 16px 16px;background:var(--bg);border-bottom:1px solid var(--line);max-height:calc(100vh - 58px);overflow:auto}
+ .mnav a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:600}
+ .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 96%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+ .mbar .btn{min-height:48px}.mbar .btn.s{color:var(--ink)}
+ body{padding-bottom:76px}
+ #top{padding:28px 0 40px}#top h1{font-size:32px}#top .lead{font-size:17px}.hero-pic{max-width:270px}
+ .cta .btn{flex:1 1 auto}
+ .paths,.aud,.pk,.terms{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:4px 16px 12px;scrollbar-width:none}
+ .paths>*,.aud>*,.pk>*,.terms>*{flex:0 0 82%;scroll-snap-align:center}
+ .terms>*{flex-basis:70%}
+ .swipe{display:block!important;font-size:13px;color:var(--mute);margin:-2px 0 4px}
+ .pc .pim{aspect-ratio:16/9}.pc>div{padding:16px 18px 18px}.pc h3{font-size:19px}
+ .cats{margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none}
+ .cmp{padding:16px 12px;overflow:visible}.cmp table{min-width:0;font-size:13px;table-layout:fixed}.cmp th,.cmp td{padding:8px 3px}.cmp th:first-child,.cmp td:first-child{width:38%}.cmp thead th{font-size:13px}.cmp tfoot td{font-size:14px}
+ .steps{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}.st{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:14px;padding:0}.st::before{grid-row:span 2;margin:0}.st h3{margin:8px 0 2px}.st p{margin:0}
+ .vc img,.vc img+p{display:none}.vc{padding:20px}
+ .gi{flex-basis:72%}
+ footer{padding-bottom:24px}
+}
+</style>
+<script>
+{const b=document.getElementById('burger'),m=document.getElementById('mnav');
+const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menü bezárása':'Menü megnyitása');m.hidden=!o};
+b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 </script>
 </body>
 </html>
