@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VitalHütte – BEMER kipróbálás, bérlés, vásárlás</title>
-<meta name="claude:search" content="Bemutató weboldal a VitalHütte számára: BEMER fizikai érterápiás eszközök kipróbálása, bérlése és vásárlása gyógyszerész kíséretében. Narancssárga, házikós arculatú, egyoldalas honlap részletes termékbemutatóval, fotógalériával, árlistával, bérlési csomagokkal és feltételekkel, biztonsági információkkal, GYIK-kel és ajánlatkérő űrlappal.">
+<meta name="claude:search" content="Bemutató weboldal a VitalHütte számára: BEMER fizikai érterápiás eszközök kipróbálása, bérlése és vásárlása gyógyszerész kíséretében. Narancssárga, házikós arculatú, egyoldalas honlap részletes termékbemutatóval, termékválasztó kérdőívvel, bérlés–vásárlás kalkulátorral, fotógalériával, árlistával, bérlési csomagokkal és feltételekkel, biztonsági információkkal, GYIK-kel és ajánlatkérő űrlappal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap">
 <style>
@@ -33,12 +33,12 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 </style>
 <header><div class="w">
 <a href="#top" aria-label="VitalHütte – vissza az elejére"><img src="logo.png" alt="VitalHütte logó"></a>
-<nav aria-label="Fő navigáció"><a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#termekek">Termékek</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a></nav>
+<nav aria-label="Fő navigáció"><a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#termekek">Termékek</a><a href="#dontes">Döntéssegítő</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a></nav>
 <a class="btn p hd-cta" href="#ajanlat">Ajánlatkérés</a>
 <button class="burger" id="burger" type="button" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobil navigáció" hidden>
-<a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#kinek">Kinek szól?</a><a href="#termekek">Termékek</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a><a href="#ajanlat">Kapcsolat</a>
+<a href="#utak">Lehetőségek</a><a href="#bemer">Mi a BEMER?</a><a href="#kinek">Kinek szól?</a><a href="#termekek">Termékek</a><a href="#dontes">Döntéssegítő</a><a href="#galeria">Galéria</a><a href="#arak">Árlista</a><a href="#berles">Bérlés</a><a href="#sport">Sport</a><a href="#biztonsag">Biztonság</a><a href="#gyik">GYIK</a><a href="#ajanlat">Kapcsolat</a>
 </nav></header>
 
 <style>
@@ -196,6 +196,80 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
 </div>
 <p class="note">A műszaki adatok a BEMER hivatalos termékoldalairól és használati útmutatójából származnak. A fotók forrása: BEMER Magyarország, <a href="https://www.bemer3000.hu/galeria.html">bemer3000.hu</a>. Az árak a 26.1-es európai árlista bruttó euróárai.</p>
 </div></section>
+<style>
+#dontes{background:var(--soft)}
+.dt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px;align-items:start}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.tool>h3{font-size:22px;margin-bottom:4px}
+.tool .sub{color:var(--mute);font-size:15px;margin-bottom:16px}
+.prog{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:6px}
+.prog i{display:block;height:100%;background:var(--or);width:0;transition:width .25s}
+.qn{font-size:13.5px;color:var(--mute);margin-bottom:6px}
+.qq{font-size:19px;font-weight:700;margin:0 0 14px;line-height:1.3}
+.opts{display:grid;gap:10px}
+.opts button{display:flex;align-items:center;text-align:left;gap:12px;min-height:52px;padding:10px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+.opts button:hover{border-color:var(--or)}
+.opts button::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--or)}
+.qback{margin-top:14px;background:none;border:0;color:var(--ord);font:inherit;font-weight:700;cursor:pointer;min-height:44px;padding:0}
+.res .rbadge{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--red);color:#fff;font-weight:700;font-size:14px;margin-bottom:10px}
+.res h4{font-size:24px;margin:0 0 6px;line-height:1.15}
+.res .rp{font-size:26px;font-weight:800;color:var(--ord);margin:6px 0 10px}
+.res ul{padding-left:1.1em;margin:0 0 14px}.res li{margin:.35em 0}
+.res .acts{display:flex;flex-wrap:wrap;gap:10px}
+.res .acts .btn{min-height:46px}
+.res .fine{font-size:13px;color:var(--mute);margin-top:14px}
+.cf label{display:block;font-weight:700;font-size:15px;margin:12px 0 6px}
+.cf select,.cf input[type=number]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+.cf .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.cf input[type=range]{width:100%;accent-color:var(--or);height:32px}
+.cf .mv{font-weight:800;color:var(--ord)}
+.cf .chk{display:flex;gap:10px;align-items:center;font-weight:600;margin-top:12px;font-size:15px}
+.cf .chk input{width:22px;height:22px;accent-color:var(--or)}
+.verdict{margin:18px 0 14px;padding:16px;border-radius:16px;background:var(--soft);font-size:17px;line-height:1.45}
+.verdict b{color:var(--ord)}
+.bars{display:grid;gap:12px}
+.bar .lb{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;margin-bottom:4px}
+.bar .lb b{white-space:nowrap}
+.bar .tr{height:16px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:99px;transition:width .3s}
+.be{margin-top:16px;font-size:14.5px;color:var(--mute)}
+.tl{display:flex;gap:2px;margin-top:8px;height:26px;align-items:flex-end}
+.tl i{flex:1;border-radius:3px 3px 0 0;min-width:0}
+.tll{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:4px}
+@media(max-width:900px){.dt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tool{padding:18px}.cf .row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="dontes"><div class="w">
+<h2>Segítség a döntéshez</h2>
+<p class="lead">Öt rövid kérdésből kiderül, melyik termék illik Önhöz, a kalkulátorral pedig összevetheti a bérlés és a vásárlás költségét.</p>
+<div class="dt">
+<div class="tool" id="quiz">
+<h3>Melyik termék illik hozzám?</h3>
+<p class="sub">Néhány kérdés a használat módjáról. Egészségügyi adatot nem kérdezünk.</p>
+<div id="qbody"></div>
+</div>
+<div class="tool cf" id="calc">
+<h3>Bérlés vagy vásárlás?</h3>
+<p class="sub">Számolja ki, hány hónap után éri meg inkább megvásárolni a készüléket.</p>
+<label for="cpr">Termék</label>
+<select id="cpr"></select>
+<div class="row2">
+<div><label for="crent">Bérleti díj (Ft / hó)</label><input type="number" id="crent" min="0" step="5000" inputmode="numeric"></div>
+<div><label for="crate">Euróárfolyam (Ft / €)</label><input type="number" id="crate" min="1" step="1" inputmode="decimal"></div>
+</div>
+<label for="cm">Tervezett használat: <span class="mv" id="cmv"></span></label>
+<input type="range" id="cm" min="1" max="36" step="1" value="6">
+<label class="chk"><input type="checkbox" id="ccr" checked> Az első havi bérleti díj beszámít a vételárba</label>
+<div class="verdict" id="cverd" aria-live="polite"></div>
+<div class="bars" id="cbars"></div>
+<div class="tl" id="ctl" aria-hidden="true"></div>
+<div class="tll"><span>1. hónap</span><span id="ctlm"></span></div>
+<p class="be" id="cbe"></p>
+<p class="note" style="margin:8px 0 0">Tájékoztató számítás. A vételár a 26.1-es európai árlista bruttó euróára, az alapértelmezett árfolyam 360 Ft/€ (2026 nyári szint), mindkettő átírható. A pontos forintárat és a bérleti feltételeket személyes ajánlatban adom meg.</p>
+</div>
+</div>
+</div></section>
+
 <style>
 #galeria{background:#24190f;color:#f7efe5}#galeria h2{color:#fff}#galeria .lead{color:#e6d6c2}
 .gs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 14px;scrollbar-width:thin}
@@ -583,6 +657,91 @@ gs.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='A
 }
 </script>
 
+<script>
+{
+// ---- Döntéssegítő: kérdőív ----
+const Q={
+ who:{q:'Kinek keresi a megoldást?',o:[['egyeni','Magamnak'],['csalad','A családnak, több főnek'],['sport','Sportolóként, a regenerációhoz'],['klub','Egyesületnek, csapatnak'],['lo','A lovamnak'],['kutya','A kutyámnak']]},
+ place:{q:'Hol és hogyan használná leginkább?',o:[['kanape','Fekve, fotelben vagy kanapén'],['agy','Ágyban, alvás közben'],['ules','Ülve: irodában, autóban'],['resz','Egy-egy testrészen, például vállon vagy derékon']]},
+ light:{q:'Érdekli a fényterápiás kiegészítő is?',o:[['igen','Igen, érdekel'],['nem','Nem, csak az alaprendszer'],['?','Még nem tudom']]},
+ dur:{q:'Mennyi ideig használná?',o:[['het','Néhány hétig, egy időszakra'],['honap','Néhány hónapig'],['tartos','Tartósan, hosszú távon'],['?','Még nem tudom, előbb kipróbálnám']]},
+ size:{q:'Hány sportoló használná?',o:[['kis','2–5 fő'],['kozep','6–15 fő'],['nagy','15 főnél több']]},
+ when:{q:'Milyen időszakra kellene?',o:[['tabor','Edzőtáborra, versenyidőszakra'],['szezon','Egész szezonra'],['?','Még nem tudjuk']]},
+ horse:{q:'Mely területeket szeretné lefedni a lován?',o:[['test','Hát és törzs'],['nyak','Hát, nyak és mar'],['lab','Hát és lábak'],['minden','Mindegyiket']]},
+ dog:{q:'Mekkora a kutyája?',o:[['kis','Kicsi vagy közepes'],['nagy','Nagy testű']]},
+ bed:{q:'Hol pihen a kutyája?',o:[['van','Van kedvenc fekhelye, maradjon az'],['uj','Új, kényelmes fekhely is jól jönne']]}
+};
+const path=a=>{const w=a.who;if(!w)return['who'];
+ if(w==='klub')return['who','size','when'];
+ if(w==='lo')return['who','horse','dur'];
+ if(w==='kutya')return['who','dog','bed','dur'];
+ return['who','place','light','dur']};
+const fmtE=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' €';
+const mode=d=>({het:['Bérlés','Rövidebb időszakra a bérlés a gazdaságosabb.'],honap:['Bérlés, utána döntés','Kezdje bérléssel. Ha beválik, vásárláskor az első havi díj beszámít.'],tartos:['Vásárlás','Hosszú távú, rendszeres használatnál a vásárlás éri meg jobban.'],'?':['Kipróbálás bérléssel','Egy hónap bérléssel kockázat nélkül kiderül, beválik-e.']}[d]||['Bérlés','']);
+const result=a=>{
+ if(a.who==='klub'){const s=a.when==='szezon';return{n:s&&a.size!=='kis'?'BEMER Premium-Set Evo (egyesületi használatra)':'Egyesületi bérlés',m:s?['Vásárlás vagy szezonbérlés','Egész szezonra a vásárlás vagy egy hosszabb bérlés is szóba jöhet, ezt közösen számoljuk ki.']:['Egyesületi bérlés','Edzőtáborra vagy versenyidőszakra a bérlés a rugalmasabb.'],p:s&&a.size!=='kis'?4790:0,w:['A B.Box Evóhoz egyszerre két applikátor csatlakoztatható, így két sportoló párhuzamosan is használhatja.',a.size==='nagy'?'Nagyobb létszámnál több készülék is kellhet, ezt az ajánlatban pontosítjuk.':'Kisebb csapatnak egy készülék is elég lehet, beosztott időpontokkal.','Helyszíni betanítást tartok a csapatnak.'],pick:'egyesületi bérlés',calc:s?'premium':null}}
+ if(a.who==='lo'){const o={test:['BEMER Horse Set',4490,'A takaró a hátat és a törzset fedi le, a szettben lábapplikátorok is vannak.'],nyak:['BEMER Perfect Horse Duo',4290,'A takaró és a nyakapplikátor együtt a hátat, a nyakat és a mart is lefedi.'],lab:['BEMER Horse Set',4490,'A szettben a takaró mellett két lábapplikátor (mandzsetta) is van.'],minden:['BEMER Horse Premium',6500,'A legteljesebb lovas csomag, a pontos tartalmát az ajánlatban megerősítem.']}[a.horse];const m=mode(a.dur);
+  return{n:o[0],p:o[1],m:a.dur==='tartos'?m:[m[0],'Lovas termékek bérléséhez egyedi ajánlatot adok.'],w:[o[2],'Saját akkumulátoros vezérlővel működik, istállóban és versenyhelyszínen is.','Megmutatom a felhelyezést és a használatot.'],pick:o[0]}}
+ if(a.who==='kutya'){const mx=a.dog==='nagy',c=a.bed==='uj';const n='BEMER Dog '+(c?'Comfort':'Basic')+(mx?' max':'');const p=c?(mx?1990:1790):(mx?1690:1490);const m=mode(a.dur);
+  return{n,p,m:a.dur==='tartos'?m:[m[0],'Kutyás termékek bérléséhez egyedi ajánlatot adok.'],w:[c?'A Comfort habmagos, nedvességálló huzatú matracot és távirányítót is tartalmaz.':'A vékony alapmatrac a kutya meglévő fekhelye alá csúsztatható.',mx?'A „max” változat nagyobb testű kutyáknak készült.':'Az alapméret kis és közepes kutyáknak való.','Akkumulátoros, vezeték nélküli vezérlő, legalább egyhetes üzemidővel.'],pick:n}}
+ // ember
+ let n,p,w=[],calc;
+ if(a.who==='csalad'){n='BEMER Premium-Set Evo';p=4790;calc='premium';w.push('Két applikátor csatlakoztatható egyszerre, így két családtag párhuzamosan, a saját intenzitásán használhatja.','Teljes test és ágy, helyi applikátorok és akkumulátoros állvány egy csomagban.')}
+ else if(a.place==='agy'){n='BEMER Classic-Set Evo, B.Bed változattal';p=4490;calc='classic';w.push('A vékony B.Bed Evo az ágyba simul, alvás közben sem érezhető.','A szettben helyi applikátorok (B.Pad, B.Spot) is vannak.')}
+ else if(a.place==='resz'){n='BEMER Classic-Set Evo';p=4490;calc='classic';w.push('A B.Pad Evo rugalmas övként vállra, derékra, lábra is felhelyezhető.','A B.Spot Evo pontszerű kezelésre való, a teljes test applikátor mellett.')}
+ else if(a.place==='ules'){n='BEMER Basic-Set Evo + B.Sit Evo';p=3590+649;calc='basic';w.push('A B.Sit Evo memóriahabos ülőpárna irodába, autóba, akár kerekesszékbe.','A Basic szett B.Body Evo applikátorával otthon fekve is használhatja.')}
+ else{n='BEMER Basic-Set Evo';p=3590;calc='basic';w.push('A B.Body Evo teljes test applikátor fotelben, kanapén és ágyban is használható.','Később bármikor bővíthető további applikátorokkal.')}
+ if(a.light==='igen'){n+=' + Light Pack Evo';p+=849;w.push('A Light Pack Evo két fénymodult és védőszemüveget tartalmaz.')}
+ if(a.who==='sport')w.push('Sportolóként edzés után vagy alvás előtt illesztheti a napirendjébe.');
+ const m=mode(a.dur);return{n,p,m,w,pick:n,calc,rent:a.dur!=='tartos'}
+};
+{
+const qb=document.getElementById('qbody');let A={},hist=[];
+const draw=()=>{const P=path(A),i=P.findIndex(k=>!(k in A));
+ if(i<0){const r=result(A);qb.innerHTML=`<div class="res"><div class="prog"><i style="width:100%"></i></div><p class="qn">Az Ön számára javasolt megoldás</p><span class="rbadge">${r.m[0]}</span><h4>${r.n}</h4>${r.p?`<div class="rp">${fmtE(r.p)} <span style="font-size:15px;font-weight:600;color:var(--mute)">listaár</span></div>`:''}<p>${r.m[1]}</p><ul>${r.w.map(x=>`<li>${x}</li>`).join('')}</ul><div class="acts"><a class="btn p" href="#ajanlat" data-pick="${r.pick}">Erre kérek ajánlatot</a>${r.calc?`<a class="btn s" href="#calc" data-calc="${r.calc}">Kiszámolom: bérlés vagy vásárlás</a>`:''}<button type="button" class="btn s" id="qre">Újrakezdés</button></div><p class="fine">A javaslat a megadott használati szokásokon alapul, tájékoztató jellegű. A végső döntés előtt átnézzük, nincs-e akadálya a használatnak.</p></div>`;
+  document.getElementById('qre').onclick=()=>{A={};hist=[];draw();qb.querySelector('button')?.focus()};
+  const c=qb.querySelector('[data-calc]');if(c)c.onclick=()=>{window.setCalc&&window.setCalc(c.dataset.calc)};return}
+ const k=P[i],q=Q[k],tot=P.length;
+ qb.innerHTML=`<div class="prog"><i style="width:${i/tot*100}%"></i></div><p class="qn">${i+1}. kérdés / ${tot}</p><p class="qq">${q.q}</p><div class="opts">${q.o.map(o=>`<button type="button" data-k="${k}" data-v="${o[0]}">${o[1]}</button>`).join('')}</div>${hist.length?'<button type="button" class="qback" id="qb">‹ Vissza</button>':''}`;
+ const b=document.getElementById('qb');if(b)b.onclick=()=>{const k2=hist.pop();delete A[k2];draw()};
+};
+qb.addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;A[b.dataset.k]=b.dataset.v;hist.push(b.dataset.k);draw();qb.querySelector('.opts button,.res .btn')?.focus({preventScroll:true})});
+draw();
+}
+// ---- Döntéssegítő: kalkulátor ----
+{
+const PR=[['basic','BEMER Basic-Set Evo',3590],['classic','BEMER Classic-Set Evo',4490],['premium','BEMER Premium-Set Evo',4790]];
+const $=id=>document.getElementById(id),sel=$('cpr'),rent=$('crent'),rate=$('crate'),mon=$('cm'),cr=$('ccr');
+sel.innerHTML=PR.map(p=>`<option value="${p[0]}">${p[1]} – ${fmtE(p[2])}</option>`).join('');
+rent.value=100000;rate.value=360;
+const ft=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' Ft';
+const calc=()=>{
+ const p=PR.find(x=>x[0]===sel.value),R=Math.max(0,+rent.value||0),X=Math.max(1,+rate.value||360),N=+mon.value;
+ const price=p[2]*X,credit=cr.checked?R:0;
+ $('cmv').textContent=N+' hónap';
+ const rentT=N*R,buyT=price,tryT=R+price-credit;
+ const S=[['Csak bérlés, '+N+' hónapig',rentT,'#fe9602'],['Azonnali vásárlás',buyT,'#e3201e'],['1 hónap bérlés, majd vásárlás',tryT,'#7a5a2a']];
+ const mx=Math.max(...S.map(s=>s[1]),1);
+ $('cbars').innerHTML=S.map(s=>`<div class="bar"><div class="lb"><span>${s[0]}</span><b>${ft(s[1])}</b></div><div class="tr"><i style="width:${s[1]/mx*100}%;background:${s[2]}"></i></div></div>`).join('');
+ const be=R>0?Math.ceil(price/R):Infinity;
+ let v;
+ if(!isFinite(be))v='Adjon meg bérleti díjat a számításhoz.';
+ else if(N<be)v=`${N} hónapos használatnál a <b>bérlés a kedvezőbb</b>, ${ft(buyT-rentT)}-tal kevesebb, mint a vásárlás.`;
+ else if(N===be)v=`${N} hónapnál a bérlés és a vásárlás <b>nagyjából ugyanannyi</b>. Ennél hosszabb használatnál a vásárlás éri meg.`;
+ else v=`${N} hónapos használatnál a <b>vásárlás a kedvezőbb</b>, ${ft(rentT-buyT)}-tal kevesebb, mint a folyamatos bérlés. A készülék ráadásul az Öné marad.`;
+ $('cverd').innerHTML=v;
+ $('cbe').textContent=isFinite(be)?`Fordulópont: kb. ${be} hónap. Ennél rövidebb használatnál a bérlés, hosszabbnál a vásárlás olcsóbb. A ${p[1]} vételára kb. ${ft(price)}.`:'';
+ const M=Math.max(N,Math.min(36,isFinite(be)?be+3:12));
+ $('ctl').innerHTML=Array.from({length:M},(_,i)=>{const m=i+1,b=m*R>=price;return`<i style="height:${Math.min(100,m*R/price*100)}%;background:${b?'#e3201e':'#fe9602'};opacity:${m<=N?1:.35}" title="${m}. hónap: ${ft(m*R)}"></i>`}).join('');
+ $('ctlm').textContent=M+'. hónap · narancs: bérlés olcsóbb, piros: vásárlás olcsóbb';
+};
+[sel,rent,rate,mon,cr].forEach(e=>e.addEventListener('input',calc));
+window.setCalc=k=>{sel.value=k;calc()};
+calc();
+}
+
+}
+</script>
 <div class="mbar" aria-label="Gyors kapcsolat"><a class="btn s" href="tel:+36709494355">Hívás</a><a class="btn p" href="#ajanlat">Ajánlatkérés</a></div>
 <style>
 html{-webkit-text-size-adjust:100%}a,button{-webkit-tap-highlight-color:transparent}
